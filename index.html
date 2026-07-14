@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hunter Campbell Coaching — Classic Physique &amp; Online Coaching</title>
+<meta name="description" content="1:1 online physique coaching with Hunter Campbell. Enjoy your life and keep an aesthetic physique — simple discipline, honest effort. Apply today.">
+<meta property="og:title" content="Hunter Campbell Coaching">
+<meta property="og:description" content="Enjoy your life. Keep the physique. Custom programming, weekly check-ins, honest coaching — apply today.">
+<meta property="og:image" content="assets/hero-portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0C0B09;
+    --card:#161411;
+    --line:#2A2620;
+    --bone:#F2EFE9;
+    --ash:#9A9284;
+    --ember:#E8632B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+  body{
+    background:var(--ink);
+    color:var(--bone);
+    font-family:'Barlow',sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  a{color:inherit}
+  img,video{display:block;max-width:100%}
+  ::selection{background:var(--ember);color:var(--ink)}
+
+  .set{
+    font-family:'Barlow Condensed',sans-serif;
+    font-weight:600;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:.8rem;
+    color:var(--ember);
+    display:flex;align-items:center;gap:12px;
+  }
+  .set::before{content:"";width:34px;height:2px;background:var(--ember)}
+
+  h1,h2,h3{
+    font-family:'Bebas Neue',sans-serif;
+    font-weight:400;
+    letter-spacing:.01em;
+    line-height:.95;
+    text-transform:uppercase;
+  }
+
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(12,11,9,.88);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:.06em;text-decoration:none}
+  .logo span{color:var(--ember)}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{font-size:.92rem;color:var(--ash);text-decoration:none;transition:color .15s}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--bone)}
+  .btn{
+    display:inline-block;
+    font-family:'Barlow Condensed',sans-serif;
+    font-weight:600;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink);background:var(--ember);
+    padding:14px 30px;text-decoration:none;
+    transition:background .15s;
+  }
+  .btn:hover{background:#F27A45}
+  .btn:focus-visible{outline:3px solid var(--bone);outline-offset:2px}
+  .btn.ghost{background:transparent;color:var(--bone);border:1px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--ember);color:var(--ember)}
+  .nav-links .btn{padding:10px 20px;font-size:.85rem}
+
+  /* ---------- hero ---------- */
+  header.hero{border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:72px 0}
+  .hero h1{font-size:clamp(3.2rem,8vw,6.6rem);margin:20px 0 8px}
+  .hero h1 em{font-style:normal;color:var(--ember)}
+  .hero .sub{max-width:520px;color:var(--ash);font-size:1.12rem;margin:18px 0 34px}
+  .hero .sub strong{color:var(--bone);font-weight:600}
+  .hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .hero .micro{font-size:.85rem;color:var(--ash);margin-top:18px}
+  .hero-photo{
+    aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line);position:relative;
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover}
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to top, rgba(12,11,9,.45), transparent 45%);
+  }
+
+  section{padding:84px 0;border-bottom:1px solid var(--line)}
+  .sec-head{margin-bottom:44px}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-top:14px}
+
+  /* ---------- motto band ---------- */
+  .motto{
+    border-bottom:1px solid var(--line);
+    padding:64px 0;text-align:center;
+    background:var(--card);
+  }
+  .motto h2{font-size:clamp(2rem,5.6vw,4rem);line-height:1.05}
+  .motto h2 em{font-style:normal;color:var(--ember)}
+  .motto p{color:var(--ash);max-width:640px;margin:18px auto 0;font-size:1.05rem}
+
+  /* ---------- split ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+  .split > div{background:var(--card);padding:36px}
+  .split h3{font-size:1.5rem;margin-bottom:16px;letter-spacing:.04em}
+  .split h3.no{color:var(--ash)}
+  .split ul{list-style:none}
+  .split li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--ash);font-size:1rem}
+  .split li:last-child{border:none}
+  .split li strong{color:var(--bone);font-weight:600}
+  .split .yes li::before{content:"→ ";color:var(--ember);font-weight:600}
+  .split .no-l li::before{content:"× ";color:var(--ash)}
+
+  /* ---------- method ---------- */
+  .method{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+  .method > div{background:var(--card);padding:32px}
+  .method .tag{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;color:var(--ember);font-size:.8rem;text-transform:uppercase}
+  .method h3{font-size:1.4rem;margin:10px 0 10px}
+  .method p{color:var(--ash);font-size:.98rem}
+
+  /* ---------- video strip ---------- */
+  .reel{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+  .reel video{width:100%;height:100%;object-fit:cover;aspect-ratio:9/12;background:var(--card)}
+  .reel-note{color:var(--ash);font-size:.9rem;margin-top:16px}
+
+  /* ---------- pricing ---------- */
+  .plans{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:start}
+  .plan{background:var(--card);border:1px solid var(--line);padding:40px}
+  .plan.featured{border:1px solid var(--ember);position:relative}
+  .badge{
+    position:absolute;top:-13px;left:32px;
+    background:var(--ember);color:var(--ink);
+    font-family:'Barlow Condensed',sans-serif;font-weight:600;
+    font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;
+    padding:5px 12px;
+  }
+  .plan h3{font-size:2rem;letter-spacing:.03em}
+  .price{font-family:'Bebas Neue',sans-serif;font-size:3.2rem;color:var(--bone);margin:14px 0 2px}
+  .price small{font-family:'Barlow',sans-serif;font-size:1rem;color:var(--ash);text-transform:none;letter-spacing:0}
+  .terms{color:var(--ash);font-size:.9rem;margin-bottom:22px}
+  .plan .pitch{color:var(--bone);margin-bottom:22px;font-size:1.02rem}
+  .plan ul{list-style:none;margin-bottom:26px}
+  .plan li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--ash);font-size:.97rem}
+  .plan li::before{content:"→ ";color:var(--ember)}
+  .plan li strong{color:var(--bone)}
+  .why3{background:var(--ink);border-left:2px solid var(--ember);padding:14px 16px;font-size:.92rem;color:var(--ash);margin-bottom:26px}
+  .plan .micro{display:block;font-size:.82rem;color:var(--ash);margin-top:12px}
+  .steer{margin-top:36px;color:var(--ash);max-width:640px;font-size:1rem}
+  .steer strong{color:var(--bone)}
+
+  /* ---------- about ---------- */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .about .photo{border:1px solid var(--line);overflow:hidden}
+  .about .photo img{width:100%;height:100%;object-fit:cover}
+  .about p{color:var(--ash);margin-bottom:16px}
+  .about p strong{color:var(--bone)}
+  .about .honest{border-left:2px solid var(--ember);padding-left:16px;font-style:italic}
+
+  /* ---------- faq ---------- */
+  details{border-bottom:1px solid var(--line)}
+  summary{
+    cursor:pointer;padding:20px 0;font-weight:600;font-size:1.05rem;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--ember);font-family:'Bebas Neue',sans-serif;font-size:1.5rem}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--ash);padding:0 0 20px;max-width:680px}
+
+  .final{text-align:center;padding:110px 0;border-bottom:none}
+  .final h2{font-size:clamp(2.6rem,7vw,5rem)}
+  .final h2 em{font-style:normal;color:var(--ember)}
+  .final p{color:var(--ash);max-width:520px;margin:18px auto 34px}
+
+  footer{border-top:1px solid var(--line);padding:36px 0;color:var(--ash);font-size:.85rem}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer a{color:var(--ash)}
+  .disclaimer{max-width:760px;margin-top:14px;font-size:.78rem;line-height:1.5}
+
+  @media (max-width:820px){
+    .nav-links a:not(.btn){display:none}
+    .hero-grid{grid-template-columns:1fr;padding:56px 0;gap:36px}
+    .split,.method,.plans,.about{grid-template-columns:1fr}
+    .reel{grid-template-columns:1fr}
+    .reel video{aspect-ratio:9/13}
+    .plan.featured{order:-1}
+    .about .photo{order:-1}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">CAMPBELL<span>&nbsp;COACHING</span></a>
+    <div class="nav-links">
+      <a href="#method">Method</a>
+      <a href="#plans">Coaching</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="https://forms.gle/6rddckL1HU9yotUX6">Apply</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="set">Online physique coaching</p>
+      <h1>Enjoy the life.<br><em>Keep the</em><br>physique.</h1>
+      <p class="sub">You don't have to give up your life to look like you train. <strong>Simple discipline. Honest effort.</strong> Custom programming, weekly check-ins, and a coach who actually answers.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://forms.gle/6rddckL1HU9yotUX6">Apply for coaching</a>
+        <a class="btn ghost" href="#plans">See the plans</a>
+      </div>
+      <p class="micro">Applications reviewed personally, within 1 business day.</p>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/hero-portrait.jpg" alt="Hunter Campbell, classic physique athlete, hitting a front pose">
+    </div>
+  </div>
+</header>
+
+<div class="motto">
+  <div class="wrap">
+    <h2>Discipline doesn't mean<br><em>giving up your life.</em></h2>
+    <p>My whole approach in one sentence: enjoy your life while maintaining a healthy, aesthetic physique — through simple discipline and consistent effort. Not extremes. Not obsession. A standard you can actually live with.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 1 — The fit</p>
+      <h2>Who this is for</h2>
+    </div>
+    <div class="split">
+      <div class="yes">
+        <h3>This is for you if</h3>
+        <ul>
+          <li>You have a <strong>specific goal</strong> — a physique, a recomp, a first show</li>
+          <li>You'll train hard for <strong>90 days minimum</strong>, not 4 weeks</li>
+          <li>You want programming built around <strong>your</strong> body, schedule, and equipment</li>
+          <li>You want a physique that fits your life — <strong>not a life that only fits the gym</strong></li>
+        </ul>
+      </div>
+      <div class="no-l">
+        <h3 class="no">This is not for you if</h3>
+        <ul>
+          <li>You're looking for a quick fix or a 30-day transformation promise</li>
+          <li>You won't log training or check in weekly</li>
+          <li>You want a coach to agree with you instead of coach you</li>
+          <li>You need medical or clinical supervision — see a professional first</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 2 — The method</p>
+      <h2>How I coach</h2>
+    </div>
+    <div class="method">
+      <div>
+        <p class="tag">Program</p>
+        <h3>Built for you</h3>
+        <p>Your training is written from your goal backward — weak points, schedule, equipment, recovery. It changes when your body does.</p>
+      </div>
+      <div>
+        <p class="tag">Check-in</p>
+        <h3>Reviewed weekly</h3>
+        <p>Every week I look at your training, physique photos, and nutrition — then adjust. You always know exactly what the next week looks like.</p>
+      </div>
+      <div>
+        <p class="tag">Access</p>
+        <h3>A real coach</h3>
+        <p>Message me anytime. I respond within 24 hours on weekdays — a person who knows your plan, not an app pretending to.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 3 — The proof</p>
+      <h2>I practice what I program</h2>
+    </div>
+    <div class="reel">
+      <video src="assets/pose1.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hunter posing — front double biceps"></video>
+      <video src="assets/pose2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hunter posing outdoors"></video>
+      <video src="assets/pose3.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hunter posing — back double biceps"></video>
+    </div>
+    <p class="reel-note">Built with the same programming, nutrition, and standards I coach — no extremes, no shortcuts. More on TikTok: <a href="https://www.tiktok.com/@soup.lifts" style="color:var(--ember)">@soup.lifts</a></p>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 4 — The work</p>
+      <h2>Two ways to train with me</h2>
+      <p style="color:var(--ash);max-width:560px">Pick based on what you need — not what's cheapest. If you're not sure, apply and I'll tell you straight which one fits.</p>
+    </div>
+
+    <div class="plans">
+      <div class="plan featured">
+        <span class="badge">Most of my clients start here</span>
+        <h3>1:1 Coaching</h3>
+        <p class="price">$150<small>/month</small></p>
+        <p class="terms">3-month minimum · limited spots</p>
+        <p class="pitch">How I work with people who have a real goal and a deadline — a first show, a recomp, a physique they've been chasing for years and can't crack alone.</p>
+        <ul>
+          <li><strong>Programming built for you</strong> — goals, schedule, equipment, weak points. Not a template.</li>
+          <li><strong>Weekly check-ins</strong> — I review your training, physique, and nutrition, and adjust.</li>
+          <li><strong>Direct access</strong> — message anytime, answered within 24 hours on weekdays.</li>
+          <li><strong>Nutrition &amp; supplement education</strong> tailored to your goal.</li>
+        </ul>
+        <div class="why3">Why 3 months: that's the minimum time it takes to change a physique. I don't take clients who want a 4-week miracle — and you shouldn't hire a coach who promises one.</div>
+        <a class="btn" href="https://forms.gle/6rddckL1HU9yotUX6">Apply for 1:1 coaching</a>
+        <span class="micro">I keep my roster small so every client gets real attention.</span>
+      </div>
+
+      <div class="plan">
+        <h3>The Team</h3>
+        <p class="price">$75<small>/month</small></p>
+        <p class="terms">Cancel anytime</p>
+        <p class="pitch">Group coaching calls every other week — training, goals, mindset, and life, with people who take this as seriously as you do.</p>
+        <ul>
+          <li>Live group call every two weeks</li>
+          <li>My training framework to run week to week</li>
+          <li>A community that notices when you go quiet</li>
+        </ul>
+        <p class="pitch" style="font-size:.95rem;color:var(--ash)">For you if: you're self-motivated in the gym but want structure, accountability, and a crew.</p>
+        <a class="btn ghost" href="https://forms.gle/6rddckL1HU9yotUX6">Join The Team</a>
+      </div>
+    </div>
+
+    <p class="steer"><strong>Not sure which one?</strong> Apply anyway. I read every application myself, and if The Team is the better fit for where you're at, I'll tell you — I'd rather put you in the right place than take your money for the wrong one.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 5 — The coach</p>
+      <h2>Who's coaching you</h2>
+    </div>
+    <div class="about">
+      <div>
+        <p><strong>I'm Hunter Campbell</strong>. I train the way the classic era intended: hard, intentional, and built around aesthetics, not just numbers on a bar.</p>
+        <p>But here's what I actually believe: your physique should add to your life, not consume it. I'm a college student who trains six days a week, runs businesses, and still shows up for the people around me — because discipline done right creates freedom, not restriction.</p>
+        <p class="honest">I'm not going to pretend to be something I'm not: I'm a coach who competes, still studies, and still does the work myself. Everything I give you is something I've tested on my own physique or my clients' — and if something is outside my lane, I'll tell you and point you to the right professional.</p>
+        <p>Watch how I train before you ever pay me a dollar — TikTok: <a href="https://www.tiktok.com/@soup.lifts" style="color:var(--ember)">@soup.lifts</a></p>
+      </div>
+      <div class="photo">
+        <img src="assets/back-shot.jpg" alt="Hunter Campbell hitting a back double biceps pose">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="set">Set 6 — Questions</p>
+      <h2>FAQ</h2>
+    </div>
+    <details>
+      <summary>Do I need competition goals to work with you?</summary>
+      <p>No. Most of my clients just want to build a physique they're proud of while still living their life — muscle, leanness, structure. Competition prep is something I offer, not a requirement.</p>
+    </details>
+    <details>
+      <summary>What happens after I apply?</summary>
+      <p>I read your application personally and reply within one business day. If it looks like a fit, we book a short call — no pressure, no script — to make sure I can actually help you before any money changes hands.</p>
+    </details>
+    <details>
+      <summary>Why is there a 3-month minimum on 1:1?</summary>
+      <p>Because real physique change takes 12+ weeks, and I'd rather turn you away than take your money for a timeline that can't work. If you want faster promises, there are plenty of coaches who'll make them.</p>
+    </details>
+    <details>
+      <summary>How does payment work?</summary>
+      <p>Simple and direct — after your call, I send payment instructions personally (PayPal or Venmo). Monthly, or the 3 months upfront if you prefer.</p>
+    </details>
+    <details>
+      <summary>Are you certified?</summary>
+      <p>I'm a competitive athlete and coach, not a doctor or dietitian — and I'll never pretend otherwise. Everything nutrition- and supplement-related is education, not prescription, and every client signs an agreement that spells that out. If you have a medical condition, talk to your physician first.</p>
+    </details>
+    <details>
+      <summary>Beginner friendly?</summary>
+      <p>Yes — programming is built around where you are, not where the template assumes you are. Beginners honestly make the fastest visible progress.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <p class="set" style="justify-content:center">Final set</p>
+    <h2>Do the work.<br><em>Keep your life.</em></h2>
+    <p>Three minutes to apply. I read every one myself and reply within a business day.</p>
+    <a class="btn" href="https://forms.gle/6rddckL1HU9yotUX6">Apply for coaching</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>© 2026 Hunter Campbell Coaching</span>
+      <span><a href="https://www.tiktok.com/@soup.lifts">TikTok @soup.lifts</a> · <a href="mailto:Huntcampb@gmail.com">Huntcampb@gmail.com</a></span>
+    </div>
+    <p class="disclaimer">Hunter Campbell is not a licensed physician, dietitian, or healthcare provider. All coaching content is for educational purposes and is not medical advice. Consult a physician before beginning any exercise or nutrition program. Results vary and are not guaranteed.</p>
+  </div>
+</footer>
+
+</body>
+</html>
